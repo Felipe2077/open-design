@@ -1,0 +1,22 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "uma-ui-ux-para-sistemas-design-system-mpue63rv",
+  "title": "Uma UI/UX para sistemas Design System",
+  "version": "0.1.0",
+  "description": "> Category: Custom · Surface: web > Source basis: Omarchy / F-Reader design system (retro-futurist minimalism, terminal-first workflows) > Version: 1.0.0",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  }
+}

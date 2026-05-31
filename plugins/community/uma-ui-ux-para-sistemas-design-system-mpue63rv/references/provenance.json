@@ -1,0 +1,40 @@
+{
+  "candidateId": "e00af997-0345-4599-9e6d-bd7aced4907f",
+  "projectId": "ds-uma-ui-ux-para-sistemas-design-system",
+  "runId": "75f89ba8-8b1c-490f-a1b4-3489eadac1b2",
+  "conversationId": "079c414d-e2f7-4ebc-81bb-b5f8753b328b",
+  "provenance": {
+    "summary": "Detected from README.md, SKILL.md, ui_kits/app/README.md, context/source-context.md after a successful run.",
+    "detectedAt": 1780267959677
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 10888,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 7746,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "ui_kits/app/README.md",
+      "label": "ui_kits/app/README.md",
+      "size": 2669,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 8429,
+      "copied": true
+    }
+  ]
+}
